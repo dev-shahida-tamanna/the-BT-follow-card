@@ -1,0 +1,105 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e8e1f9;
+}
+
+.container {
+    max-width: 1140px;
+    margin: auto;
+}
+
+section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.card {
+    width: 90%;
+    max-width: 400px;
+    margin: 0 auto;
+    box-shadow: 1px 10px 10px 1px ;
+    box-shadow: rgba(92, 75, 120, 0.25) 0px 5px 8px;
+    border:  none;
+    border-radius: 20px;
+}
+
+
+.cardImg {
+    background: #e4d8ff;
+    padding: 30px  100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+}
+
+
+.cardImg img {
+    width: 100%;
+
+}
+
+.content-wrapper {
+    padding: 20px;
+}
+
+.cardCnt h1 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #6b4e9f;
+    margin-top: 20px;
+}
+.cardCnt h1 span {
+    font-weight: 700;
+}
+
+.cardCnt p {
+    font-size: 18px;
+    color: #a66859;
+    margin-bottom: 20px;
+}
+
+.cardBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.cardBtn button {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 100%;
+    background-color: #6b4e9f;
+    color: #fff;
+    border: none;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: 400;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cardBtn button:hover {
+    background-color: #543880;
+}
